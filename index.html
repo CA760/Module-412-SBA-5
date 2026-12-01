@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Blog</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="page-header">
+            <p class="eyebrow">YOUR PERSONAL SPACE</p>
+            <h1>My Journal</h1>
+            <p class="intro">Capture your thoughts, one post at a time.</p>
+        </header>
+
+        <section class="form-card">
+
+            <h2 id="formHeading">Create a post</h2>
+
+            <form id="postForm" novalidate>
+
+                <label for="postTitle">Post Title</label>
+                <input type="text" id="postTitle"
+                    placeholder="Give your post a title">
+
+                <span id="titleError" class="error-message"></span>
+
+                <label for="postContent">Your Thoughts</label>
+                <textarea id="postContent" rows="6"
+                    placeholder="Start writing here..."></textarea>
+
+                <span id="contentError" class="error-message"></span>
+
+                <div class="form-actions">
+
+                    <button type="submit" id="saveButton">
+                        Publish Post
+                    </button>
+
+                    <button type="button" id="cancelButton"
+                        class="secondary-button" hidden>
+                        Cancel Edit
+                    </button>
+
+                </div>
+
+                <p id="formStatus" class="form-status"></p>
+
+            </form>
+
+        </section>
+
+        <section class="posts-section">
+
+            <h2>Journal Entries</h2>
+
+            <div id="postsList" class="posts-list"></div>
+
+            <p id="emptyMessage" class="empty-message">
+                Create your first journal entry above.
+            </p>
+
+        </section>
+
+        <footer>
+            This will be Saved in the browser localStorage.
+        </footer>
+
+    </main>
+
+</body>
+</html>
