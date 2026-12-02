@@ -270,5 +270,5 @@ postsList.addEventListener("click", function(event) {
 // Cancel editing
 cancelButton.addEventListener("click", resetForm);
 
-// Display saved posts when page loads
+// Display saved posts when page load
 renderPosts();

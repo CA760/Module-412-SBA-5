@@ -104,7 +104,7 @@ textarea.valid {
 .form-actions {
     display: flex;
     gap: 10px;
-    margin-top: 12px;
+    margin-top: 10px;
 }
 
 button {
@@ -129,11 +129,11 @@ button:hover {
 /* Posts */
 
 .posts-section {
-    mar*in-top: 36px;
+    margin-top: 36px;
 }
 
 .posts-list {
-   *display: grid;
+   display: grid;
     gap: 14px;
 }
 
